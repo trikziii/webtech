@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d7cec7;
+    color: #512323;
+}
+
+header {
+    background-color: #512323;
+    color: #eeeeee;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #76323f;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    color: #eeeeee;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+nav a:hover {
+    background-color: #c09f80;
+    color: #512323;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    background-color: #eeeeee;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #512323;
+    border-bottom: 2px solid #c09f80;
+    padding-bottom: 5px;
+}
+
+.profile {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px auto;
+    border: 3px solid #c09f80;
+}
+
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    border: 1px solid #d7cec7;
+    padding: 15px;
+    margin: 5px;
+    border-radius: 10px;
+    background-color: #d7cec7;
+}
+
+.card h3 {
+    color: #76323f;
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    color: #512323;
+}
+
+input, textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #c09f80;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #512323;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #76323f;
+    color: #eeeeee;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c09f80;
+    color: #512323;
+}
+
+footer {
+    background-color: #512323;
+    color: #eeeeee;
+    padding: 15px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    main {
+        width: 95%;
+    }
+}
